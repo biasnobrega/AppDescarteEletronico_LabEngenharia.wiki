@@ -1,4 +1,4 @@
-## 7.1 Cadastro
+## 8.1 Cadastro
 
 Empresas ou responsáveis poderão cadastrar novos pontos de coleta.
 
@@ -15,13 +15,13 @@ Durante o cadastro poderão ser informadas características como:
 - Realização de triagem;
 - Realização de desmontagem.
 
-## 7.2 Informações
+## 8.2 Informações
 
 O usuário poderá consultar as informações de cada ponto de coleta.
 
 Essas informações serão importantes para determinar se o local é adequado para determinado resíduo.
 
-## 7.3 Capacidade
+## 8.3 Capacidade
 
 Cada ponto poderá possuir uma capacidade máxima para recebimento de resíduos.
 
@@ -29,7 +29,7 @@ Esse fator será especialmente importante no cenário B2B, no qual empresas pode
 
 O sistema deverá verificar se o ponto possui capacidade suficiente para receber determinado volume.
 
-## 7.4 Melhor Ponto
+## 8.4 Melhor Ponto
 
 O EcoTech não deverá considerar apenas a distância na escolha do ponto.
 

@@ -1,12 +1,6 @@
 # EcoTech
 
 
-## 4 Requisitos do Sistema
-
-- [4.1 Requisitos Funcionais](4.1-Requisitos-Funcionais)
-- [4.2 Requisitos Não Funcionais](4.2-Requisitos-Nao-Funcionais)
-- [4.3 Priorização dos Requisitos](4.3-Priorizacao-dos-Requisitos)
-
 ## 5 Inteligência Artificial
 
 - [5.1 Identificação dos Resíduos](5.1-Identificacao-dos-Residuos)

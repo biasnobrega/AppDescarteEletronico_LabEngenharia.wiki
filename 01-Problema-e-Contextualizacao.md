@@ -1,0 +1,5 @@
+O descarte incorreto de resíduos eletrônicos é um problema ambiental e também uma oportunidade de reaproveitamento de materiais.
+Diversos produtos eletrônicos podem conter componentes e materiais que possuem valor ou que podem ser encaminhados para processos de reciclagem e reutilização. Entretanto, muitas pessoas não sabem identificar corretamente esses materiais ou desconhecem os locais adequados para realizar o descarte.
+A proposta do EcoTech é tornar esse processo mais simples.
+Em vez de o usuário precisar descobrir sozinho o que é determinado equipamento, procurar informações sobre sua composição e depois procurar um local adequado para descarte, o sistema concentra essas etapas em uma única plataforma.
+O documento inicial do projeto define justamente como problema a existência de resíduos eletrônicos que são armazenados ou descartados mesmo possuindo possibilidade de reaproveitamento e reciclagem.

@@ -1,11 +1,5 @@
 # EcoTech
 
-## 2 Contextualização
-
-- [2.1 Problema](2.1-Problema)
-- [2.2 Motivação](2.2-Motivacao)
-- [2.3 Justificativa](2.3-Justificativa)
-
 ## 3 Proposta do Sistema
 
 - [3.1 Visão Geral](3.1-Visao-Geral)

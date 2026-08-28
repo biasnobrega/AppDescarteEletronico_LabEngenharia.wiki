@@ -1,10 +1,5 @@
 # EcoTech
 
-## 1 Objetivo
-
-- [1.1 Objetivo](1.1-Objetivo)
-- [1.2 Objetivos Específicos](1.2-Objetivos-Especificos)
-
 ## 2 Contextualização
 
 - [2.1 Problema](2.1-Problema)

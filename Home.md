@@ -1,15 +1,5 @@
 # EcoTech
 
-
-## 6 Teoria dos Grafos
-
-- [6.1 Aplicação da Teoria dos Grafos](6.1-Aplicacao-da-Teoria-dos-Grafos)
-- [6.2 Vértices](6.2-Vertices)
-- [6.3 Arestas](6.3-Arestas)
-- [6.4 Pesos](6.4-Pesos)
-- [6.5 Modelagem do Grafo](6.5-Modelagem-do-Grafo)
-- [6.6 Rotas e Caminhos](6.6-Rotas-e-Caminhos)
-
 ## 7 Pontos de Coleta
 
 - [7.1 Cadastro dos Pontos](7.1-Cadastro-dos-Pontos)

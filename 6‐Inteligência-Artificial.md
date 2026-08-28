@@ -32,7 +32,7 @@ Identificação do resíduo
 Classificação
    ↓
 Resultado apresentado ao usuário
-
+'''text
 
 
 ### 6.3 Estimativa de composição e valor 

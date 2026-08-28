@@ -1,29 +1,5 @@
 # EcoTech
 
-## 7 Pontos de Coleta
-
-- [7.1 Cadastro dos Pontos](7.1-Cadastro-dos-Pontos)
-- [7.2 Informações dos Pontos](7.2-Informacoes-dos-Pontos)
-- [7.3 Capacidade](7.3-Capacidade)
-- [7.4 Melhor Ponto de Coleta](7.4-Melhor-Ponto-de-Coleta)
-
-## 8 Funcionalidades
-
-- [8.1 Cadastro e Login](8.1-Cadastro-e-Login)
-- [8.2 Identificação de Resíduos](8.2-Identificacao-de-Residuos)
-- [8.3 Mapa](8.3-Mapa)
-- [8.4 Rotas](8.4-Rotas)
-- [8.5 Solicitação de Retirada](8.5-Solicitacao-de-Retirada)
-- [8.6 Histórico](8.6-Historico)
-- [8.7 Notificações](8.7-Notificacoes)
-
-## 9 Arquitetura do Sistema
-
-- [9.1 Arquitetura](9.1-Arquitetura)
-- [9.2 Tecnologias](9.2-Tecnologias)
-- [9.3 Banco de Dados](9.3-Banco-de-Dados)
-- [9.4 Fluxo do Sistema](9.4-Fluxo-do-Sistema)
-
 ## 10 Sustentabilidade e ODS
 
 - [10.1 ODS 1 – Erradicação da Pobreza](10.1-ODS-1)

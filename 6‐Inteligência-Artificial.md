@@ -15,7 +15,7 @@ Algumas categorias consideradas no projeto são:
 - Outros resíduos eletrônicos.
 
 
-###6.2 Classificação por imagem 
+### 6.2 Classificação por imagem 
 O fluxo de identificação poderá seguir as seguintes etapas:
 
 ```text

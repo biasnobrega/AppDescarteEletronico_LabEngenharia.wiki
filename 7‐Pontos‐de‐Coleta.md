@@ -1,4 +1,3 @@
-```markdown
 ## 7.1 Cadastro
 
 Empresas ou responsáveis poderão cadastrar novos pontos de coleta.

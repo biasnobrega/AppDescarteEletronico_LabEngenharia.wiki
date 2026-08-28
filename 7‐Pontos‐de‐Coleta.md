@@ -1,6 +1,4 @@
 ```markdown
-# 7 Pontos de Coleta
-
 ## 7.1 Cadastro
 
 Empresas ou responsáveis poderão cadastrar novos pontos de coleta.

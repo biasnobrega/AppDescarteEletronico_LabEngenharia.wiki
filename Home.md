@@ -1,12 +1,6 @@
 # EcoTech
 
 
-## 5 Inteligência Artificial
-
-- [5.1 Identificação dos Resíduos](5.1-Identificacao-dos-Residuos)
-- [5.2 Classificação por Imagem](5.2-Classificacao-por-Imagem)
-- [5.3 Estimativa de Composição e Valor](5.3-Estimativa-de-Composicao-e-Valor)
-
 ## 6 Teoria dos Grafos
 
 - [6.1 Aplicação da Teoria dos Grafos](6.1-Aplicacao-da-Teoria-dos-Grafos)

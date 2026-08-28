@@ -1,11 +1,5 @@
 # EcoTech
 
-## 3 Proposta do Sistema
-
-- [3.1 Visão Geral](3.1-Visao-Geral)
-- [3.2 Público-Alvo](3.2-Publico-Alvo)
-- [3.3 Aplicação B2C](3.3-Aplicacao-B2C)
-- [3.4 Aplicação B2B](3.4-Aplicacao-B2B)
 
 ## 4 Requisitos do Sistema
 

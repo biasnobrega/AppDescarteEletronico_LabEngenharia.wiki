@@ -1,4 +1,4 @@
-## 1.1 Objetivo
+## 2.1 Objetivo
 
 O objetivo do **EcoTech** é desenvolver uma solução tecnológica para facilitar a identificação, valorização e destinação adequada de resíduos eletrônicos.
 
@@ -6,7 +6,7 @@ A plataforma utilizará **Inteligência Artificial** para identificar resíduos 
 
 Além disso, serão utilizados recursos de **geolocalização** e **Teoria dos Grafos** para organizar e analisar a rede de pontos de coleta, auxiliando o usuário na escolha de uma opção adequada para a destinação do resíduo.
 
-## 1.2 Objetivos Específicos
+## 2.2 Objetivos Específicos
 
 - Identificar resíduos eletrônicos por meio de imagens;
 - Classificar os tipos de resíduos;

@@ -1,5 +1,11 @@
 # EcoTech
 
+- [Interação humanocomputador](Interação-humanocomputador)
+
+- [Teoria dos grafos](Teroria-dos-grafos)
+
+- [Lab de engenharia de software](Lab-de-engenharia-de-software)
+
 - [01 - Problema e Contextualização](01--Problema-e-Contextualizacao)
 
 - [02 - Objetivo](02--Objetivo)

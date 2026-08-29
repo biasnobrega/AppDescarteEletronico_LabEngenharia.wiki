@@ -1,38 +1,15 @@
 # EcoTech
 
-- [Descrição](Descrição)
+> **Sistema inteligente para identificação, valorização e destinação adequada de resíduos eletrônicos**
 
-- [Objetivo](Objetivo)
-
-- [ODS](ODS)
-
-- [Interação humanocomputador](Interação-humanocomputador)
-
-- [Teoria dos grafos](Teroria-dos-grafos)
-
-- [Lab de engenharia de software](Lab-de-engenharia-de-software)
-
-- [01 - Problema e Contextualização](01--Problema-e-Contextualizacao)
-
-- [02 - Objetivo](02--Objetivo)
-
-- [03 - Proposta do Sistema](03--Proposta-do-Sistema)
-
-- [04 - Requisitos do Sistema](04--Requisitos-do-Sistema)
-
-- [05 - Inteligência Artificial](05--Inteligencia-Artificial)
-
-- [06 - Teoria dos Grafos](06--Teoria-dos-Grafos)
-
-- [07 - Pontos de Coleta](07--Pontos-de-Coleta)
-
-- [08 - Funcionalidades](08--Funcionalidades)
-
-- [09 - Arquitetura do Sistema](09--Arquitetura-do-Sistema)
-
-- [10 - Sustentabilidade e ODS](10--Sustentabilidade-e-ODS)
-
-- [11 - Desenvolvimento](11--Desenvolvimento)
-
+O **EcoTech** é uma proposta de sistema voltada à gestão de resíduos eletrônicos, utilizando **Inteligência Artificial, geolocalização e Teoria dos Grafos** para auxiliar usuários e empresas na identificação, valorização e destinação adequada desses materiais.
 
 ---
+
+## Menu
+
+- [Informações do Projeto](01-Informacoes-do-Projeto)
+- [Interação Humano-Computador](02-Interacao-Humano-Computador)
+- [Teoria dos Grafos](03-Teoria-dos-Grafos)
+- [Laboratório de Engenharia de Software](04-Laboratorio-de-Engenharia-de-Software)
+- [Requisitos do Sistema](05-Requisitos-do-Sistema)

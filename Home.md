@@ -1,5 +1,11 @@
 # EcoTech
 
+- [Descrição](Descrição)
+
+- [Objetivo](Objetivo)
+
+- [ODS](ODS)
+
 - [Interação humanocomputador](Interação-humanocomputador)
 
 - [Teoria dos grafos](Teroria-dos-grafos)
@@ -28,6 +34,5 @@
 
 - [11 - Desenvolvimento](11--Desenvolvimento)
 
-- [12 - Equipe](12--Equipe)
 
 ---

@@ -1,4 +1,4 @@
-## 02.2 Análise de Usuários
+## 02.1 Análise de Usuários
 
 A análise de usuários busca compreender quem utilizará o EcoTech, suas necessidades, objetivos e dificuldades.
 
@@ -12,7 +12,7 @@ Empresas e indústrias que possuem maiores quantidades de resíduos e precisam d
 
 ---
 
-## 02.3 Análise de Tarefas
+## 02.2 Análise de Tarefas
 
 A análise de tarefas busca identificar as principais ações que o usuário deverá realizar durante a utilização do sistema.
 
@@ -31,7 +31,7 @@ Entre as principais tarefas estão:
 
 ---
 
-## 02.4 Modelo Conceitual
+## 02.3 Modelo Conceitual
 
 O modelo conceitual representa os principais elementos envolvidos no funcionamento do EcoTech e as relações entre eles.
 
@@ -49,7 +49,7 @@ Os principais conceitos envolvidos são:
 
 ---
 
-## 02.5 Brainstorm
+## 02.4 Brainstorm
 
 O brainstorm foi utilizado para levantar ideias relacionadas ao problema de descarte de resíduos eletrônicos e identificar possíveis funcionalidades para a solução.
 
@@ -68,7 +68,7 @@ Entre as ideias levantadas estão:
 
 ---
 
-## 02.6 Ciclo de Desenvolvimento
+## 02.5 Ciclo de Desenvolvimento
 
 O desenvolvimento do EcoTech considera um processo iterativo, permitindo que a solução seja construída e aprimorada progressivamente.
 
@@ -85,7 +85,7 @@ As etapas envolvem:
 
 ---
 
-## 02.7 Requisitos Funcionais e Não Funcionais
+## 02.6 Requisitos Funcionais e Não Funcionais
 
 Os requisitos detalhados do sistema estão disponíveis na página:
 

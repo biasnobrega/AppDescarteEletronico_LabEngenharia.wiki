@@ -1,1 +1,1 @@
-https://www.figma.com/make/FpyTN0v6CFCagqc48Vxs4R/Ecotech?t=9O2CybcWwmls6oW6-1
+https://www.figma.com/make/FpyTN0v6CFCagqc48Vxs4R/Ecotech?fullscreen=1&t=LpwKdX8EGfTwYS9u-1&code-node-id=0-6

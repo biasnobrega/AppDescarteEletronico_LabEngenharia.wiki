@@ -402,3 +402,5 @@ Após escolher uma empresa, James pode solicitar a coleta e acompanhar o process
 Ao final, o sistema permite registrar o comprovante da destinação correta, dando maior segurança e controle sobre o processo.
 
 ---
+
+[⬅️ Voltar ao Menu](Home)

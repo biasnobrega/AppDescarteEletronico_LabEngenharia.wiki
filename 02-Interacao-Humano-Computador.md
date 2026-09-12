@@ -624,7 +624,7 @@ O EcoTech deve auxiliar no cadastro dos lotes, busca por empresas compatíveis, 
 
 ---
 
-## 02.7 Modelo GOMS
+# 02.7 Modelo GOMS
 
 ## 2º Cenário – Descarte de Equipamentos de Familiares
 

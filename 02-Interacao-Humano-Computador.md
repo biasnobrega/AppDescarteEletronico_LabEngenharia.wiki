@@ -625,7 +625,6 @@ O EcoTech deve auxiliar no cadastro dos lotes, busca por empresas compatíveis, 
 ---
 
 ## 02.7 Modelo GOMS
-# Modelo GOMS
 
 ## 2º Cenário – Descarte de Equipamentos de Familiares
 
@@ -635,10 +634,7 @@ O EcoTech deve auxiliar no cadastro dos lotes, busca por empresas compatíveis, 
 
 **Realizar o descarte de um equipamento eletrônico utilizando o EcoTech.**
 
----
-
 # Modelo GOMS
-
 | **Elemento GOMS** | **Código** | **Descrição** |
 |---|---|---|
 | **Goal – Objetivo principal** | **G0** | Realizar o descarte adequado de um equipamento eletrônico utilizando o EcoTech. |

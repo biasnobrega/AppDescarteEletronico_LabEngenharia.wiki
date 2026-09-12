@@ -9,7 +9,9 @@ O **EcoTech** é uma proposta de sistema voltada à gestão de resíduos eletrô
 ## Menu
 
 - [Informações do Projeto](01-Informacoes-do-Projeto)
+- [Personas e cenários](Personas-e-cenários)
 - [Interação Humano-Computador](02-Interacao-Humano-Computador)
 - [Teoria dos Grafos](03-Teoria-dos-Grafos)
 - [Laboratório de Engenharia de Software](04-Laboratorio-de-Engenharia-de-Software)
 - [Requisitos do Sistema](05-Requisitos-do-Sistema)
+- [figma](Figma)

@@ -86,62 +86,111 @@ As etapas envolvem:
 ---
 
 ## 2.6 Modelo conceitual
-1°. Cenário - Identificação e valorização de resíduos (Mariana Oliveira)
 
+# 1º Cenário – Identificação e Valorização de Resíduos
+<img width="384" height="493" alt="image" src="https://github.com/user-attachments/assets/ff1272ce-3080-4d71-ba87-ce7de0dde946" />
 
-<img width="473" height="597" alt="image" src="https://github.com/user-attachments/assets/15d858ca-7dbc-4d1b-a8f2-12d2d2640003" />
-P1 - Mariana encontra resíduos eletrônicos antigos em sua casa
+## Persona: Mariana Oliveira
+
+Neste cenário, **Mariana Oliveira** encontra diferentes resíduos eletrônicos antigos em sua casa e deseja compreender melhor quais materiais possui.
+
+Como não possui conhecimentos técnicos sobre resíduos eletrônicos, Mariana utiliza o **EcoTech** para identificar os equipamentos e materiais por meio de **Inteligência Artificial**, consultar informações sobre os resíduos encontrados e visualizar uma possível **estimativa de valor**.
+
+Após compreender melhor os materiais identificados, Mariana poderá encontrar uma forma adequada para realizar o descarte dos resíduos.
+
+## P1 – Mariana encontra resíduos eletrônicos antigos em sua casa
+
 - O que Mariana considera um resíduo eletrônico?
 - Que tipos de resíduos ela deseja identificar?
 - É possível analisar vários resíduos ao mesmo tempo?
-P2 - Mariana não sabe exatamente quais materiais possui
+
+---
+
+## P2 – Mariana não sabe exatamente quais materiais possui
+
 - Como o EcoTech ajudará Mariana a descobrir quais materiais estão presentes?
 - Quais informações sobre o material devem ser apresentadas para que ela consiga compreendê-lo?
 - E se Mariana já souber qual é o equipamento ou material?
-P3 - Mariana não sabe se os resíduos possuem algum valor
+
+---
+
+## P3 – Mariana não sabe se os resíduos possuem algum valor
+
 - Como o sistema apresentará a estimativa de valor?
 - Quais informações serão utilizadas para calcular essa estimativa?
 - E se o resíduo não possuir valor estimado?
 - Como deixar claro para Mariana que se trata apenas de uma estimativa?
-P4 - Mariana utiliza o EcoTech para identificar os resíduos
+
+---
+
+## P4 – Mariana utiliza o EcoTech para identificar os resíduos
+
 - Como Mariana encontra a função de identificação no EcoTech?
 - O que ela precisa fazer para iniciar uma nova identificação?
 - Quais informações o sistema precisa solicitar antes da análise?
-P5 - Mariana tira uma foto dos resíduos
+
+---
+
+## P5 – Mariana tira uma foto dos resíduos
+
 - Como Mariana adicionará a foto ao sistema?
 - Ela poderá tirar uma nova foto ou utilizar uma imagem já existente?
 - E se a foto estiver escura, desfocada ou não mostrar o resíduo adequadamente?
 - E se existirem vários objetos na mesma foto?
 - Como o sistema informa que é necessário tirar outra foto?
-P6 - Mariana informa a quantidade ou o peso aproximado
+
+---
+
+## P6 – Mariana informa a quantidade ou o peso aproximado
+
 - Como Mariana deverá informar a quantidade ou o peso?
 - O que acontece se ela não souber o peso do material?
 - A quantidade e o peso são obrigatórios ou opcionais?
 - Quais unidades de medida deverão ser utilizadas?
-P7 - O EcoTech utiliza IA para identificar os materiais
+
+---
+
+## P7 – O EcoTech utiliza IA para identificar os materiais
+
 - Como o sistema informa ao usuário que a imagem está sendo analisada?
 - E se a IA não conseguir identificar o material?
 - E se a IA identificar o material incorretamente?
 - Mariana poderá corrigir a identificação feita pelo sistema?
-P8 - O EcoTech apresenta os materiais identificados
+
+---
+
+## P8 – O EcoTech apresenta os materiais identificados
+
 - Quais informações serão apresentadas sobre o material identificado?
 - Como Mariana saberá que a identificação está correta?
 - O sistema deve mostrar o nível de confiança da identificação?
 - Mariana poderá confirmar ou alterar o resultado?
-P9 - O EcoTech apresenta uma estimativa de valor
+
+---
+
+## P9 – O EcoTech apresenta uma estimativa de valor
+
 - Como a estimativa será apresentada?
 - O valor será calculado por unidade, quantidade ou peso?
 - Por que aquele material possui determinado valor?
 - O sistema explicará como chegou à estimativa apresentada?
-P10 - Mariana compreende melhor quais resíduos possui
+
+---
+
+## P10 – Mariana compreende melhor quais resíduos possui
+
 - Quais informações Mariana precisa receber para compreender o resultado?
 - Como essas informações podem ser apresentadas de maneira simples para uma usuária com pouco conhecimento técnico?
 - O que Mariana pode fazer depois de visualizar o resultado?
-P11 - Mariana encontra uma forma adequada de realizar o descarte
+
+---
+
+## P11 – Mariana encontra uma forma adequada de realizar o descarte
+
 - Como Mariana poderá prosseguir para o descarte após a identificação?
 - Quais opções de descarte o EcoTech deverá apresentar?
 - Como o sistema indicará quais opções aceitam aquele tipo de resíduo?
-- E se não existir uma opção de descarte disponível próxima à usuária??
+- E se não existir uma opção de descarte disponível próxima à usuária?
 
 # 2º Cenário – Descarte de Equipamentos de Familiares
 
@@ -623,10 +672,6 @@ O EcoTech deve auxiliar no cadastro dos lotes, busca por empresas compatíveis, 
 
 Utilizado quando a usuária consegue transportar o equipamento.
 
-### Sequência
-
-```text
-O1 → O2 → O3 → O4 → O5 → O6 → O7 → O8 → O9 → O10
 
 ## 02.8 Requisitos Funcionais e Não Funcionais
 

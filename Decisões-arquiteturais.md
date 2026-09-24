@@ -1,5 +1,5 @@
 
-<img width="1431" height="951" alt="ecotechh" src="https://github.com/user-attachments/assets/2b656c40-6d68-449b-b315-62a1822aad25" />
+<img width="1123" height="748" alt="Screenshot 2026-09-24 at 16 48 53" src="https://github.com/user-attachments/assets/f4ac6c74-126e-42ba-9585-4dc7f42c1d6d" />
 
 
 ## Frontend estático: S3 + CloudFront

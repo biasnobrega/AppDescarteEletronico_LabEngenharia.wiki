@@ -1,4 +1,4 @@
-
+Link da apresentação: https://canva.link/neaisav62klhfm7
 <img width="1123" height="748" alt="Screenshot 2026-09-24 at 16 48 53" src="https://github.com/user-attachments/assets/f4ac6c74-126e-42ba-9585-4dc7f42c1d6d" />
 
 

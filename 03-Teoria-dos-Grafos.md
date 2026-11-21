@@ -106,7 +106,7 @@ P1 P3 1.6
 ```
 
 ### Visualização do grafo completo
-
+<img width="600" height="382" alt="Captura de Tela 2026-11-20 às 23 30 40" src="https://github.com/user-attachments/assets/feaafb5d-62f8-47b0-a0db-8a14a6cda71b" />
 
 
 ---

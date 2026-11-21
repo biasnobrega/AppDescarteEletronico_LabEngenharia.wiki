@@ -83,15 +83,14 @@ O objetivo é utilizar essa estrutura para estudar a rede e auxiliar na identifi
 
 ### Representação
 
-<img width="494" height="381" alt="image" src="https://github.com/user-attachments/assets/fdafa5e9-cd7c-4d1b-885a-a46f7d212913" />
-<img width="488" height="638" alt="image" src="https://github.com/user-attachments/assets/41d3edd7-0ad8-40d8-9396-30fa05c32b82" />
 
 ---
 
 ## 03.5 Dados e Implementação
 
-- **Fonte dos dados:** lista oficial de Ecopontos da [[Prefeitura de São Paulo](https://prefeitura.sp.gov.br/w/conhe%C3%A7a-os-ecopontos-da-cidade-de-s%C3%A3o-paulo)](https://prefeitura.sp.gov.br/w/conhe%C3%A7a-os-ecopontos-da-cidade-de-s%C3%A3o-paulo) (nome, bairro e subprefeitura).
-- **Tamanho do grafo:** **125 vértices e 308 arestas**.
+- **Fonte dos dados:** lista oficial de Ecopontos da [[Prefeitura de São Paulo]
+(https://prefeitura.sp.gov.br/w/conhe%C3%A7a-os-ecopontos-da-cidade-de-s%C3%A3o-paulo). 
+
 - **Distâncias:** a fonte não traz coordenadas; as distâncias foram **estimadas** a partir da localização aproximada de cada subprefeitura.
 - **Linguagem e estrutura:** Python, classe `Grafo` com **lista de adjacência** (adequada a grafos esparsos).
 - **Arquivo `grafo.txt`:** 1ª linha = categoria (3); 2ª = número de vértices; uma linha por vértice (`id "rótulo" peso`); número de arestas; uma linha por aresta (`v1 v2 peso`).
@@ -108,9 +107,8 @@ P1 P3 1.6
 
 ### Visualização do grafo completo
 
-![[Grafo completo do EcoTech](https://claude.ai/chat/images/grafo_ecotech.png)](images/grafo_ecotech.png)
+<img width="4400" height="3200" alt="grafo_ecotech" src="https://github.com/user-attachments/assets/1f537cf1-ccb7-4ca7-9061-de184d15a9e8" />
 
-*Layout por forças (não geográfico): pontos ligados ficam próximos. Pode ser gerado com `desenhar_grafo.py`.*
 
 ---
 
@@ -134,9 +132,9 @@ P1 P3 1.6
 
 ### Menor caminho entre dois pontos — Dijkstra
 
-Responde "qual o trajeto mais curto entre dois Ecopontos?". Exemplo: **P1 → P80 = 31,8 km em 12 trechos**.
+Responde "qual o trajeto mais curto entre dois Ecopontos?". 
+Exemplo: **P1 → P80 = 31,8 km em 12 trechos**.
 
-![[Menor caminho P1 a P80](https://claude.ai/chat/images/fig_caminho.png)](images/fig_caminho.png)
 
 *Complexidade: O((V + A) log V), com fila de prioridade (heap).*
 
@@ -148,7 +146,7 @@ O mesmo algoritmo, ordenando as distâncias. Para o P1, os 5 mais próximos são
 
 Rede de menor distância total que mantém todos os pontos conectados: **124 arestas, 176,7 km**, ou seja, 29,2% dos 604,5 km do grafo completo.
 
-![[Árvore Geradora Mínima](https://claude.ai/chat/images/fig_agm.png)](images/fig_agm.png)
+<img width="474" height="391" alt="Captura de Tela 2026-11-20 às 23 29 03" src="https://github.com/user-attachments/assets/901a5af5-d7bc-4490-ac0d-4d973ea636f3" />
 
 ---
 

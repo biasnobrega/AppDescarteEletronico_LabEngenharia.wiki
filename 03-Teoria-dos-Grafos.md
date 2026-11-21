@@ -40,7 +40,7 @@ Cada ponto poderá possuir informações como:
 - realização de coleta;
 - realização de triagem ou desmontagem.
 
-> **Na implementação atual (Parte 3)**, cada vértice é um Ecoponto da Prefeitura de São Paulo e guarda **id** (P1, P2, …), **rótulo** (nome do Ecoponto e bairro) e **peso = capacidade de recebimento (150 m³)**. Os demais atributos acima ficam para etapas futuras.
+> **Na implementação **, cada vértice é um Ecoponto da Prefeitura de São Paulo e guarda **id** (P1, P2, …), **rótulo** (nome do Ecoponto e bairro) e **peso = capacidade de recebimento (150 m³)**. Os demais atributos acima ficam para etapas futuras.
 
 ### Arestas
 
@@ -52,7 +52,7 @@ Os pesos das arestas poderão representar:
 - tempo de deslocamento;
 - ou outra medida relacionada ao deslocamento entre os pontos.
 
-> **Na implementação atual**, o peso da aresta é a **distância aproximada em km**, e cada Ecoponto é ligado aos **quatro vizinhos mais próximos**.
+> **Na implementação **, o peso da aresta é a **distância aproximada em km**, e cada Ecoponto é ligado aos **quatro vizinhos mais próximos**.
 
 ---
 

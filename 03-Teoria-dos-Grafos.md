@@ -107,7 +107,6 @@ P1 P3 1.6
 
 ### Visualização do grafo completo
 
-<img width="4400" height="3200" alt="grafo_ecotech" src="https://github.com/user-attachments/assets/1f537cf1-ccb7-4ca7-9061-de184d15a9e8" />
 
 
 ---
@@ -165,7 +164,8 @@ Rede de menor distância total que mantém todos os pontos conectados: **124 are
 - **Hamiltoniano:** decidir isso é NP-completo. O programa usa condições necessárias (2-conexidade e blocos-folha), a condição suficiente de Dirac e a heurística de rotações de Pósa. Aqui a inexistência é **provada**, não estimada.
 - **Pontes:** P55–P54, P88–P16, P119–P113, P92–P9, P46–P30, P48–P94 e P3–P45.
 
-![[Coloração, articulações e pontes](https://claude.ai/chat/images/fig_coloracao.png)](images/fig_coloracao.png)
+<img width="530" height="291" alt="Captura de Tela 2026-11-20 às 23 31 38" src="https://github.com/user-attachments/assets/dd470619-8325-4a37-a490-6a4eb078c4fa" />
+
 
 *Cores = coloração; contorno preto = ponto de articulação; arestas vermelhas = pontes.*
 

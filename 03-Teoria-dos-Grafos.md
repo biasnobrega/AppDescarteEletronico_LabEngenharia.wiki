@@ -18,7 +18,7 @@ Os vértices (nós) representam os pontos de coleta de resíduos eletrônicos. C
 - realização de coleta;
 - realização de triagem ou desmontagem.
 
-**Na implementação:** cada vértice é um Ecoponto da Prefeitura de São Paulo e guarda `id` (P1, P2, …), rótulo (nome do Ecoponto e bairro) e peso = capacidade de recebimento (150 m³). Os demais atributos acima ficam para etapas futuras.
+**Na implementação:** cada vértice é um Ecoponto da Prefeitura de São Paulo e guarda `id` (P1, P2, …), rótulo (nome do Ecoponto e bairro) e peso = capacidade de recebimento varia conforme o Ecoponto). Os demais atributos acima ficam para etapas futuras.
 
 ### Arestas
 
@@ -77,7 +77,7 @@ P1 P3 1.6
 |---|---|
 | Vértices | 125 |
 | Arestas | 308 |
-| Peso dos vértices | 150 m³ em todos |
+| Peso dos vértices | capacidade em m³ (varia por Ecoponto) |
 | Peso das arestas (km) | mín. 0,0 · máx. 8,6 · média 1,96 · mediana 1,5 · soma 604,5 |
 | Grau dos vértices | mín. 4 · máx. 8 · média 4,93 |
 | Densidade | 0,040 (grafo esparso) |
